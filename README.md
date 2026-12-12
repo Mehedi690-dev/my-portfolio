@@ -23,9 +23,10 @@ Vanilla JavaScript
 
 ## Structure:
 
-index.html        # Page content
-style.css         # Styling, dark mode, responsive layout
-script.js         # Interactions and animations
- images/
-   └── profile.jpg   # Profile photo
-README.md
+
+├── index.html        # Page content
+├── style.css         # Styling, dark mode, responsive layout
+├── script.js         # Interactions and animations
+├── images/
+│   └── profile.jpg   # Profile photo
+└── README.md
