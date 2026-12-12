@@ -17,9 +17,9 @@ Contact section with email, phone, LinkedIn, GitHub and map links
 
 
 ## Built With
-HTML5
-CSS3 (custom properties, grid, flexbox,)
-Vanilla JavaScript
+## HTML5
+## CSS3 (custom properties, grid, flexbox,)
+## Vanilla JavaScript
 
 ## Structure:
 
