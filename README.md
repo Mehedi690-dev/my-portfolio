@@ -16,17 +16,17 @@ Education, certifications and extra-curricular activities
 Contact section with email, phone, LinkedIn, GitHub and map links
 
 
-## Built With
-## HTML5
-## CSS3 (custom properties, grid, flexbox,)
-## Vanilla JavaScript
+## Built With:
+##HTML5
+##CSS3 (custom properties, grid, flexbox,)
+##Vanilla JavaScript
 
 ## Structure:
 
 
-├── index.html        # Page content
-├── style.css         # Styling, dark mode, responsive layout
-├── script.js         # Interactions and animations
-├── images/
-│   └── profile.jpg   # Profile photo
-└── README.md
+##index.html        #Page content
+##style.css         # Styling, dark mode, responsive layout
+##script.js         # Interactions and animations
+##images/
+│   └── ##profile.jpg   # Profile photo
+└── ##README.md
